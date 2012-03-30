@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Snippet_template
+Bundle-SymbolicName: snippet
+Bundle-Version: 1.0.0.qualifier
+Bundle-Activator: snippet_template.Activator
+Require-Bundle: org.eclipse.core.runtime,
+ org.eclipse.swt
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-1.6
